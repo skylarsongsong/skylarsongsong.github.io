@@ -1,12 +1,13 @@
-
 .DS_Store
 .ipynb_checkpoints/
 _build/
+.venv/
+__pycache__/
+.ruff_cache/
 
 # make sure Labs aren't included
 Lab*.ipynb
 lab*.ipynb
-.venv/
 
-# MyST build outputs
-_build
+# reference notebooks from other courses
+samples/
